@@ -21,8 +21,6 @@ export type Service = {
   description: string;
   icon: ServiceIcon;
   image: string;
-  /** false = visible uniquement sur /prestations */
-  showOnHome?: boolean;
 };
 
 export const services: Service[] = [
@@ -34,6 +32,15 @@ export const services: Service[] = [
       "Taille de formation et d'entretien pour haies et arbustes. Respect des périodes de végétation et finitions soignées pour un rendu impeccable toute l'année.",
     icon: "scissors",
     image: "/assets/images/prestations/haies-prestation.jpg",
+  },
+  {
+    id: "elagage-demontage",
+    title: "Élagage & démontage d'arbres",
+    shortDescription: "Taille, sécurisation et abattage en toute sécurité.",
+    description:
+      "Élagage, taille sanitaire et démontage d'arbres par des professionnels équipés. Intervention sécurisée selon la hauteur et l'environnement.",
+    icon: "treeDeciduous",
+    image: "/assets/images/prestations/elagage.jpg",
   },
   {
     id: "tonte",
@@ -54,25 +61,6 @@ export const services: Service[] = [
     image: "/assets/images/prestations/debroussaillage-prestation.jpg",
   },
   {
-    id: "elagage-demontage",
-    title: "Élagage & démontage d'arbres",
-    shortDescription: "Taille, sécurisation et abattage en toute sécurité.",
-    description:
-      "Élagage, taille sanitaire et démontage d'arbres par des professionnels équipés. Intervention sécurisée selon la hauteur et l'environnement.",
-    icon: "treeDeciduous",
-    image: "/assets/images/prestations/elagage.jpg",
-  },
-  {
-    id: "engazonnement",
-    title: "Engazonnement",
-    shortDescription: "Gazon naturel ou synthétique, semis ou plaquettes.",
-    description:
-      "Préparation du sol, nivellement, semis ou pose de gazon en rouleau. Nous choisissons ensemble la solution adaptée à votre terrain, votre budget et votre usage.",
-    icon: "sprout",
-    image: "/assets/images/prestations/engazonnement-prestation.jpg",
-    showOnHome: false,
-  },
-  {
     id: "plantation",
     title: "Plantation",
     shortDescription: "Arbres, arbustes, haies et massifs floraux installés avec soin.",
@@ -91,5 +79,3 @@ export const services: Service[] = [
     image: "/assets/images/prestations/creation-prestation.jpg",
   },
 ];
-
-export const homeServices = services.filter((s) => s.showOnHome !== false);

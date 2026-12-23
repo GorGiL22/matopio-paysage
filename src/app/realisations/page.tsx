@@ -9,7 +9,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "Réalisations — Avant / Après",
   description:
-    "Découvrez nos réalisations paysagères : jardins, terrasses bois, engazonnements. Galerie avant/après par Matopio Paysage à Lyon.",
+    "Découvrez nos réalisations paysagères : jardins, plantations, élagage. Galerie avant/après par Matopio Paysage à Lissieu.",
   path: "/realisations",
 });
 

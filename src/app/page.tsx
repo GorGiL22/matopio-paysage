@@ -7,7 +7,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { SectionDivider } from "@/components/ui/SectionDivider";
 import { Button } from "@/components/ui/Button";
 import { homeSections } from "@/content/site";
-import { homeServices } from "@/content/services";
+import { services } from "@/content/services";
 import { projects } from "@/content/projects";
 import { fetchGoogleReviews } from "@/lib/google-reviews";
 
@@ -27,7 +27,7 @@ export default async function HomePage() {
             eyebrow={false}
           />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {homeServices.map((service, i) => (
+            {services.map((service, i) => (
               <ServiceCard key={service.id} service={service} index={i} compact />
             ))}
           </div>

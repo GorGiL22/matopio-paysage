@@ -6,9 +6,9 @@
 
 export const site = {
   name: "Matopio Paysage",
-  tagline: "Entretien et Création de jardins",
+  tagline: "Entretien de jardins et élagage autour de Lyon",
   description:
-    "Paysagiste professionnel en France. Tonte, taille de haies, élagage, engazonnement, plantation, débroussaillage et création paysagère. Devis gratuit sous 48h.",
+    "Paysagiste professionnel en France. Tonte, taille de haies, élagage, plantation, débroussaillage et création paysagère. Devis gratuit sous 48h.",
   url: "https://www.matopio-paysage.fr", // À remplacer par votre domaine
 
   contact: {
@@ -55,7 +55,6 @@ export const site = {
       "paysagiste",
       "paysagiste Lyon",
       "entretien jardin",
-      "engazonnement",
       "taille haies",
       "aménagement extérieur",
       "création paysagère",
